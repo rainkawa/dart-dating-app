@@ -1,15 +1,15 @@
 # DART
 Dating & Flört App
 
-Version: 0.1.0
-
-Initial Flutter application scaffold.
+A Kosovo-focused dating platform.
 
 ## Technology
-- Flutter
-- Dart
-- Android
-- Future backend: PHP + MySQL 8
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- MySQL 8
+- Capacitor (future Android application)
 
-## Build
-Android APK is built through GitHub Actions.
+## Development
+Web-first development. Android packaging will be added later.
