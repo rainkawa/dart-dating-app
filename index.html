@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0911">
+  <meta name="description" content="DART — Kosovo'da yeni insanlarla tanış.">
+  <title>DART — Dating & Flört App</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="DART ana sayfa">
+        <span class="brand-mark">D</span>
+        <span>DART<span class="brand-dot">.</span></span>
+      </a>
+
+      <div class="topbar-right">
+        <div class="location-pill">
+          <span class="location-icon">⌖</span>
+          <span>Prishtinë</span>
+        </div>
+        <select id="languageSelect" class="language-select" aria-label="Language">
+          <option value="tr">TR</option>
+          <option value="sq">SQ</option>
+          <option value="en">EN</option>
+          <option value="sr">SR</option>
+        </select>
+        <button class="avatar-button" data-view="profile" aria-label="Profil">M</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="view active" id="discoverView">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="discoverEyebrow">YENİ İNSANLAR, YENİ HİKÂYELER</p>
+            <h1 data-i18n="discoverTitle">Keşfet<span class="accent">.</span></h1>
+          </div>
+          <button class="filter-button" id="filterButton" aria-label="Filtreler">☷</button>
+        </div>
+
+        <div class="discover-meta">
+          <span class="online-indicator"></span>
+          <span data-i18n="profilesNearby">Yakınındaki profiller</span>
+          <span class="meta-separator">·</span>
+          <span>18–30</span>
+        </div>
+
+        <div class="profile-card" id="profileCard">
+          <div class="profile-photo photo-one" id="profilePhoto">
+            <div class="photo-overlay"></div>
+            <div class="photo-top">
+              <span class="verified">✓ <span data-i18n="verified">Doğrulanmış</span></span>
+              <span class="photo-count" id="photoCount">1 / 4</span>
+            </div>
+            <div class="photo-bottom">
+              <div class="profile-identity">
+                <div class="name-line">
+                  <h2 id="profileName">Arta, 23</h2>
+                  <span class="online-dot"></span>
+                </div>
+                <p id="profileLocation">⌖ Prishtinë · 2 km</p>
+              </div>
+              <button class="info-button" id="infoButton" aria-label="Profil bilgisi">i</button>
+            </div>
+          </div>
+
+          <div class="profile-details">
+            <div class="profile-tags" id="profileTags">
+              <span>☕ Coffee</span><span>♫ Music</span><span>✈ Travel</span>
+            </div>
+            <p class="profile-bio" id="profileBio">Good coffee, long walks and conversations that go somewhere.</p>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button class="action-button pass-button" id="passButton" aria-label="Geç">✕</button>
+          <button class="action-button super-button" id="superButton" aria-label="Süper beğen">★</button>
+          <button class="action-button like-button" id="likeButton" aria-label="Beğen">♥</button>
+        </div>
+        <p class="action-hint" data-i18n="actionHint">Karar vermek için profili incele</p>
+      </section>
+
+      <section class="view" id="likesView">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="yourConnections">BAĞLANTILARIN</p>
+            <h1 data-i18n="likesTitle">Beğeniler<span class="accent">.</span></h1>
+          </div>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">♥</div>
+          <h2 data-i18n="likesEmptyTitle">İlk beğenini bekliyoruz</h2>
+          <p data-i18n="likesEmptyText">Beğendiğin profiller burada görünecek.</p>
+          <button class="primary-button" data-go="discover" data-i18n="discoverButton">Keşfetmeye başla</button>
+        </div>
+      </section>
+
+      <section class="view" id="messagesView">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="yourConversations">SOHBETLERİN</p>
+            <h1 data-i18n="messagesTitle">Mesajlar<span class="accent">.</span></h1>
+          </div>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">✉</div>
+          <h2 data-i18n="messagesEmptyTitle">Henüz sohbet yok</h2>
+          <p data-i18n="messagesEmptyText">Eşleştiğinde sohbetlerin burada görünecek.</p>
+          <button class="primary-button" data-go="discover" data-i18n="discoverButton">Keşfetmeye başla</button>
+        </div>
+      </section>
+
+      <section class="view" id="profileView">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="yourSpace">SENİN ALANIN</p>
+            <h1 data-i18n="profileTitle">Profilim<span class="accent">.</span></h1>
+          </div>
+        </div>
+        <div class="own-profile">
+          <div class="own-avatar">M</div>
+          <h2 data-i18n="yourProfile">Profilin</h2>
+          <p data-i18n="profileSetupText">DART deneyimine başlamak için profilini oluştur.</p>
+          <button class="primary-button" id="editProfileButton" data-i18n="createProfile">Profil oluştur</button>
+        </div>
+        <div class="settings-list">
+          <div class="setting-row"><span>⌖</span><span data-i18n="locationSetting">Konum ve mesafe</span><span>›</span></div>
+          <div class="setting-row"><span>☷</span><span data-i18n="preferencesSetting">Keşfetme tercihleri</span><span>›</span></div>
+          <div class="setting-row"><span>♙</span><span data-i18n="privacySetting">Gizlilik ve güvenlik</span><span>›</span></div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Ana navigasyon">
+      <button class="nav-item active" data-view="discover">
+        <span class="nav-icon">⌕</span><span data-i18n="navDiscover">Keşfet</span>
+      </button>
+      <button class="nav-item" data-view="likes">
+        <span class="nav-icon">♡</span><span data-i18n="navLikes">Beğeniler</span>
+      </button>
+      <button class="nav-item" data-view="messages">
+        <span class="nav-icon">✉</span><span data-i18n="navMessages">Mesajlar</span>
+      </button>
+      <button class="nav-item" data-view="profile">
+        <span class="nav-icon">♙</span><span data-i18n="navProfile">Profil</span>
+      </button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
