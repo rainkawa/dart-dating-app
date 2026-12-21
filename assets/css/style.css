@@ -1228,3 +1228,134 @@ body.modal-open {
     padding: 18px;
   }
 }
+
+/* DART V0.1.4 — PROFILE BUILDER */
+
+.profile-editor form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-editor form > label {
+  margin: 10px 0 2px;
+}
+
+.profile-editor input:not([type="file"]),
+.profile-editor select,
+.profile-editor textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  background: #100d15;
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+}
+
+.profile-editor textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.profile-editor input:focus,
+.profile-editor select:focus,
+.profile-editor textarea:focus {
+  border-color: var(--purple);
+}
+
+.profile-editor input[type="file"] {
+  width: 100%;
+  padding: 10px 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.photo-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.photo-preview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin: 8px 0;
+}
+
+.photo-preview-item {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: #100d15;
+}
+
+.photo-preview-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-preview-item button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(0,0,0,.75);
+  color: white;
+  font-size: 17px;
+}
+
+.own-avatar-photo {
+  overflow: hidden;
+  background-position: center;
+  background-size: cover;
+}
+
+.own-profile-tags {
+  justify-content: center;
+  margin: 10px 0 17px;
+}
+
+.own-photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  margin-top: 22px;
+}
+
+.own-photo-gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  object-fit: cover;
+}
+
+.profile-editor .modal-actions {
+  position: sticky;
+  bottom: -18px;
+  padding: 12px 0 3px;
+  background: #191420;
+}
+
+@media (max-width: 380px) {
+  .profile-editor {
+    padding: 16px;
+  }
+
+  .photo-preview {
+    gap: 6px;
+  }
+}
